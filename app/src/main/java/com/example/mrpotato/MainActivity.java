@@ -21,6 +21,7 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
+        Log.d("MrPotato", "Aplikasi MrPotato berhasil dibuka");
         CheckBox cbHat = findViewById(R.id.cbHat);
         ImageView imgHat = findViewById(R.id.imgHat);
         cbHat.setOnCheckedChangeListener((buttonView, isChecked) -> {
