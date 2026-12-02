@@ -129,30 +129,35 @@
                     android:id="@+id/cbHat"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:checked="true"
                     android:text="Topi" />
 
                 <CheckBox
                     android:id="@+id/cbNose"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:checked="true"
                     android:text="Hidung" />
 
                 <CheckBox
                     android:id="@+id/cbArms"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:checked="true"
                     android:text="Tangan" />
 
                 <CheckBox
                     android:id="@+id/cbEyes"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:checked="true"
                     android:text="Mata" />
 
                 <CheckBox
                     android:id="@+id/cbGlasses"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:checked="true"
                     android:text="Kacamata" />
             </LinearLayout>
 
@@ -167,30 +172,35 @@
                     android:id="@+id/cbEyebrows"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:checked="true"
                     android:text="Alis" />
 
                 <CheckBox
                     android:id="@+id/cbEars"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:checked="true"
                     android:text="Telinga" />
 
                 <CheckBox
                     android:id="@+id/cbMouth"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:checked="true"
                     android:text="Mulut" />
 
                 <CheckBox
                     android:id="@+id/cbMustache"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:checked="true"
                     android:text="Kumis" />
 
                 <CheckBox
                     android:id="@+id/cbShoes"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:checked="true"
                     android:text="Sepatu" />
             </LinearLayout>
         </LinearLayout>
