@@ -19,7 +19,6 @@
             android:id="@+id/foto_profil"
             android:layout_width="70dp"
             android:layout_height="70dp"
-            android:layout_gravity="center_horizontal"
             app:srcCompat="@drawable/foto_profil" />
 
         <TextView
@@ -33,6 +32,12 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="22415029" />
+
+        <TextView
+            android:id="@+id/textView5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sistem dan Teknologi Informasi" />
 
         <FrameLayout
             android:id="@+id/framePotato"
